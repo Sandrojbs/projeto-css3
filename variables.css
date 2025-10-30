@@ -1,0 +1,26 @@
+:root {
+    /* CORES */
+    --cor-primaria: #3498db;
+    --cor-secundaria: #2ecc71;
+    --cor-terciaria: #e74c3c;
+    --cor-quaternaria: #f1c40f;
+    --cor-neutra-1: #ffffff;
+    --cor-neutra-2: #f4f4f4;
+    --cor-neutra-3: #bdc3c7;
+    --cor-neutra-4: #2c3e50;
+
+    /* TIPOGRAFIA */
+    --fonte-titulo: 32px;
+    --fonte-subtitulo: 24px;
+    --fonte-texto: 16px;
+    --fonte-card-titulo: 20px;
+    --fonte-card-texto: 14px;
+
+    /* ESPAÇAMENTOS */
+    --space-8: 8px;
+    --space-16: 16px;
+    --space-24: 24px;
+    --space-32: 32px;
+    --space-48: 48px;
+    --space-64: 64px;
+}
